@@ -7,7 +7,7 @@
 **The advanced prompt optimization engine — Claude Opus 4.8 · GPT‑5.5 · recursive iteration.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-e0383b.svg)](./LICENSE)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15-0a0a0b?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-0a0a0b?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React 19](https://img.shields.io/badge/React-19-0a0a0b?logo=react&logoColor=61dafb)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-0a0a0b?logo=typescript&logoColor=3178c6)](https://www.typescriptlang.org)
 [![Claude Opus 4.8](https://img.shields.io/badge/Claude-Opus%204.8-e0383b?logo=anthropic&logoColor=white)](https://www.anthropic.com)
@@ -48,7 +48,7 @@ npm run dev                  # http://localhost:3000
 | `npm run dev` | Start the local Next.js dev server. | Add Next flags after `--`, for example `npm run dev -- --hostname 0.0.0.0 --port 3000`. |
 | `npm run build` | Create the production build used by Vercel. | Run before deploys/PRs to verify App Router compilation. |
 | `npm run start` | Serve the built app locally. | Requires `npm run build` first; supports Next flags after `--`. |
-| `npm run lint` | Run linting. | Falls back to `eslint .` if the local Next CLI does not provide `next lint`. |
+| `npm run lint` | Run linting. | Runs the ESLint CLI (`eslint .`) with the flat config in `eslint.config.mjs`; Next.js 16 removed `next lint`. |
 | `npm run typecheck` | Run TypeScript without emitting files. | Equivalent to `tsc --noEmit`. |
 
 ## Mobile-first polish

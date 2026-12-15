@@ -14,7 +14,7 @@ A VASEY/AI production. © VASEY Multimedia.
 
 ## Tech stack
 
-- **Next.js 15** (App Router) + **React 19** + **TypeScript**
+- **Next.js 16** (App Router) + **React 19** + **TypeScript**
 - **Streaming** Server-Sent-Events API route (`app/api/refine/route.ts`)
 - **Anthropic SDK** (`@anthropic-ai/sdk`) → Claude **Opus 4.8** (`claude-opus-4-8`)
 - **OpenAI SDK** (`openai`) → **GPT‑5.5** (`gpt-5.5`)
@@ -79,7 +79,7 @@ npm install        # install deps
 npm run dev        # local dev at http://localhost:3000
 npm run build      # production build (also what Vercel runs)
 npm run start      # serve the production build
-npm run lint       # next lint
+npm run lint       # eslint . (flat config)
 ```
 
 ## Environment variables
